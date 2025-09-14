@@ -1,0 +1,21 @@
+# ninja log v5
+2	1485	1757863321685425625	CMakeFiles/Assgn_1.dir/glad/glad.c.o	5b2ce15abc8eded6
+5	1853	1757863322053431328	CMakeFiles/Assgn_1.dir/imgui/backends/imgui_impl_opengl3.cpp.o	57f6c492dd985727
+4	1901	1757863322101432072	CMakeFiles/Assgn_1.dir/imgui/backends/imgui_impl_glfw.cpp.o	3f467e4c971b9103
+3	4336	1757863324535469783	CMakeFiles/Assgn_1.dir/imgui/imgui_tables.cpp.o	feeb525a619812f1
+4	3477	1757863323676456475	CMakeFiles/Assgn_1.dir/imgui/imgui_demo.cpp.o	a0b0a93f36c4ad36
+0	4687	1757863324887475237	CMakeFiles/Assgn_1.dir/main.cpp.o	a25022b93287afad
+3	5141	1757863325340482254	CMakeFiles/Assgn_1.dir/imgui/imgui_widgets.cpp.o	418e8fd85c76ccf5
+2	4917	1757863325116478785	CMakeFiles/Assgn_1.dir/imgui/imgui_draw.cpp.o	acac629502d94e1a
+2	5731	1757863325930491394	CMakeFiles/Assgn_1.dir/imgui/imgui.cpp.o	f59194966cd6c884
+5731	6141	1757863326339497730	Assgn_1	793f5fd12e9d5445
+8	254	1757863477419826210	CMakeFiles/Assgn_1.dir/imgui/backends/imgui_impl_opengl3.cpp.o	f7c407adee2533e0
+3	281	1757863477443826579	CMakeFiles/Assgn_1.dir/glad/glad.c.o	69643fe160bfd7e7
+7	296	1757863477453826732	CMakeFiles/Assgn_1.dir/imgui/backends/imgui_impl_glfw.cpp.o	75a1aa12908c6ed6
+3	1576	1757863478739846461	CMakeFiles/Assgn_1.dir/main.cpp.o	600a11a7654ec94c
+5	1991	1757863479153852812	CMakeFiles/Assgn_1.dir/imgui/imgui_tables.cpp.o	38a292cb8f3a09e
+6	2325	1757863479488857950	CMakeFiles/Assgn_1.dir/imgui/imgui_demo.cpp.o	f46efc05f1e01467
+4	2590	1757863479753862015	CMakeFiles/Assgn_1.dir/imgui/imgui_draw.cpp.o	6b895994a6fe3c57
+5	3225	1757863480389871772	CMakeFiles/Assgn_1.dir/imgui/imgui_widgets.cpp.o	3f79fb8d18c37670
+4	3756	1757863480917879871	CMakeFiles/Assgn_1.dir/imgui/imgui.cpp.o	2cea5507945f746e
+3756	3956	1757863481117882938	Assgn_1	40f0d398a23b17c7
